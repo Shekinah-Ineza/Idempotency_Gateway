@@ -1,0 +1,23 @@
+{
+  "name": "idempotency-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Java implementation of FinSafe's pay-once idempotency gateway.",
+  "scripts": {
+    "build": "javac -encoding UTF-8 --release 8 -d dist src/main/java/com/finsafe/gateway/IdempotencyGatewayApplication.java",
+    "start": "npm run build && java -cp dist com.finsafe.gateway.IdempotencyGatewayApplication",
+    "dev": "npm start",
+    "test:manual": "node scripts/smoke-test.js",
+    "frontend:install": "npm install --prefix frontend",
+    "frontend:dev": "npm run dev --prefix frontend"
+  },
+  "keywords": [
+    "java",
+    "idempotency",
+    "payments",
+    "gateway"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {}
+}
